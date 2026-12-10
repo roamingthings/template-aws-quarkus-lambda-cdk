@@ -26,7 +26,7 @@ class GreeterResourceTest {
                 .accept("application/json")
                 .body(item)
                 .when()
-                .post("/api/greet")
+                .post("/greet")
                 .then()
                 .statusCode(200)
                 .extract()
