@@ -9,7 +9,7 @@ jspecify = "1.0.1"
 junitJupiter = "6.1.3"
 nullaway = "0.14.2"
 nullaway-plugin = "3.2.0"
-quarkivers-mcp = "2.0.2"
+quarkivers-mcp = "3.0.0.Alpha1"
 slf4j = "2.0.20"
 
 [libraries]
